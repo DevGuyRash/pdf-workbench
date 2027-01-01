@@ -30,7 +30,7 @@ get `name_2.pdf`, `name_3.pdf`, ...).
 
 ## Install
 
-Download the wheel and `SHA256SUMS` from the [latest release](https://github.com/FutureDevGuys/pdf-workbench/releases/latest), verify the wheel, and install it with `python -m pip install ./pdf_workbench-*.whl`. Install `pypdfium2` alongside the wheel when PDF-to-image rendering is needed.
+Download the wheel and `SHA256SUMS` from the [latest release](https://github.com/DevGuyRash/pdf-workbench/releases/latest), verify the wheel, and install it with `python -m pip install ./pdf_workbench-*.whl`. Install `pypdfium2` alongside the wheel when PDF-to-image rendering is needed.
 
 This installs the `pdf-workbench` command.
 
