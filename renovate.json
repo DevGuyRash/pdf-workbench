@@ -1,0 +1,13 @@
+{
+  "$schema": "https://docs.renovatebot.com/renovate-schema.json",
+  "extends": ["github>FutureDevGuys/.github:mend"],
+  "packageRules": [
+    {
+      "description": "Keep the Python 3.9 job on its supported Ubuntu image.",
+      "matchManagers": ["github-actions"],
+      "matchDepNames": ["ubuntu"],
+      "matchFileNames": [".github/workflows/validate.yml"],
+      "enabled": false
+    }
+  ]
+}
