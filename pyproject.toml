@@ -17,7 +17,7 @@ classifiers = [
     "Programming Language :: Python :: 3",
     "Topic :: Office/Business",
 ]
-urls = { Homepage = "https://github.com/FutureDevGuys/pdf-workbench", Documentation = "https://github.com/FutureDevGuys/pdf-workbench#readme", Issues = "https://github.com/FutureDevGuys/pdf-workbench/issues" }
+urls = { Homepage = "https://github.com/DevGuyRash/pdf-workbench", Documentation = "https://github.com/DevGuyRash/pdf-workbench#readme", Issues = "https://github.com/DevGuyRash/pdf-workbench/issues" }
 dependencies = [
     "pypdf[crypto]>=4.0",
     "Pillow>=10.0",
